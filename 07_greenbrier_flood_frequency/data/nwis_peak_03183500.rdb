@@ -1,0 +1,204 @@
+#
+# U.S. Geological Survey
+# National Water Information System
+# Retrieved: 2026-12-26 05:14:24 EST
+#
+# ---------------------------------- WARNING ----------------------------------------
+# Some of the data that you have obtained from this U.S. Geological Survey database
+# may not have received Director's approval. Any such data values are qualified
+# as provisional and are subject to revision. Provisional data are released on the
+# condition that neither the USGS nor the United States Government may be held liable
+# for any damages resulting from its use.
+#
+# More data may be available offline.
+# For more information on these data,  contact  USGS Water Data Inquiries.
+# This file contains the annual peak streamflow data.
+#
+# This information includes the following fields:
+#
+#  agency_cd     Agency Code
+#  site_no       USGS station number
+#  peak_dt       Date of peak streamflow (format YYYY-MM-DD)
+#  peak_tm       Time of peak streamflow (24 hour format, 00:00 - 23:59)
+#  peak_va       Annual peak streamflow value in cfs
+#  peak_cd       Peak Discharge-Qualification codes (see explanation below)
+#  gage_ht       Gage height for the associated peak streamflow in feet
+#  gage_ht_cd    Gage height qualification codes
+#  year_last_pk  Peak streamflow reported is the highest since this year
+#  ag_dt         Date of maximum gage-height for water year (if not concurrent with peak)
+#  ag_tm         Time of maximum gage-height for water year (if not concurrent with peak
+#  ag_gage_ht    maximum Gage height for water year in feet (if not concurrent with peak
+#  ag_gage_ht_cd maximum Gage height code
+#
+# Sites in this file include:
+#  USGS 03183500 GREENBRIER RIVER AT ALDERSON, WV
+#
+# Peak Streamflow-Qualification Codes(peak_cd):
+#   1 ... Discharge is a Maximum Daily Average
+#   2 ... Discharge is an Estimate
+#   3 ... Discharge affected by Dam Failure
+#   4 ... Discharge less than indicated value,
+#           which is Minimum Recordable Discharge at this site
+#   5 ... Discharge affected to unknown degree by
+#           Regulation or Diversion
+#   6 ... Discharge affected by Regulation or Diversion
+#   7 ... Discharge is an Historic Peak
+#   8 ... Discharge actually greater than indicated value
+#   9 ... Discharge due to Snowmelt, Hurricane,
+#           Ice-Jam or Debris Dam breakup
+#   A ... Year of occurrence is unknown or not exact
+#   Bd ... Day of occurrence is unknown or not exact
+#   Bm ... Month of occurrence is unknown or not exact
+#   C ... All or part of the record affected by Urbanization,
+#            Mining, Agricultural changes, Channelization, or other
+#   F ... Peak supplied by another agency
+#   O ... Opportunistic value not from systematic data collection
+#   R ... Revised
+#
+# Gage height qualification codes(gage_ht_cd,ag_gage_ht_cd):
+#   1 ... Gage height affected by backwater
+#   2 ... Gage height not the maximum for the year
+#   3 ... Gage height at different site and(or) datum
+#   4 ... Gage height below minimum recordable elevation
+#   5 ... Gage height is an estimate
+#   6 ... Gage datum changed during this year
+#   7 ... Debris, mud, or hyper-concentrated flow
+#   8 ... Gage height tidally affected
+#   Bd ... Day of occurrence is unknown or not exact
+#   Bm ... Month of occurrence is unknown or not exact
+#   F ... Peak supplied by another agency
+#   R ... Revised
+#
+#
+agency_cd	site_no	peak_dt	peak_tm	peak_va	peak_cd	gage_ht	gage_ht_cd	year_last_pk	ag_dt	ag_tm	ag_gage_ht	ag_gage_ht_cd
+5s	15s	10d	6s	8s	33s	8s	27s	4s	10d	6s	8s	27s
+USGS	03183500	1896-03-30		28800		11.30	3					
+USGS	03183500	1897-02-23		54000		17.50	3					
+USGS	03183500	1898-08-11		52500		17.05	3					
+USGS	03183500	1899-03-05		48900		16.15	3					
+USGS	03183500	1900-03-21		17100	1							
+USGS	03183500	1900-11-26		56800	1							
+USGS	03183500	1902-03-01		43800		15.00	3					
+USGS	03183500	1903-03-23		48900		16.17	3					
+USGS	03183500	1904-01-23		25700		10.50	3					
+USGS	03183500	1905-05-12		37600		13.35	3					
+USGS	03183500	1906-01-23		26000		10.60	3					
+USGS	03183500	1907-06-14		52500		17.00	3					
+USGS	03183500	1908-02-16		52500		17.00	3					
+USGS	03183500	1909-04-15		20000		9.00	3					
+USGS	03183500	1910-06-17		45900		15.50	3					
+USGS	03183500	1911-01-30		43800		15.00	3					
+USGS	03183500	1912-03-16		35500		13.00	3					
+USGS	03183500	1913-03-27		64000		19.40	3					
+USGS	03183500	1914-02-20		16400		8.00	3					
+USGS	03183500	1915-02-02		40800		14.50	3					
+USGS	03183500	1915-10-02		27200		11.30	3					
+USGS	03183500	1917-03-04		43000		15.00	3					
+USGS	03183500	1918-03-14		77500		22.00	3					
+USGS	03183500	1919-01-02		49000		16.30	3					
+USGS	03183500	1919-12-07		38000		14.00	3					
+USGS	03183500	1920-12-15		11500		6.95	3					
+USGS	03183500	1922-02-21		22200		10.50	3					
+USGS	03183500	1923-02-02		19500		9.58	3					
+USGS	03183500	1924-05-12		36200		13.60	3					
+USGS	03183500	1925-03-20		15100		8.20	3					
+USGS	03183500	1926-01-20		20700		9.95	3					
+USGS	03183500	1926-12-26		40200		14.50	3					
+USGS	03183500	1928-05-01		18000		9.00	3					
+USGS	03183500	1929-02-28		32700		13.15	3					
+USGS	03183500	1929-11-18		34400		14.20	6					
+USGS	03183500	1931-04-05		14500		8.40						
+USGS	03183500	1932-02-05		45800		16.96						
+USGS	03183500	1933-03-20		26400		11.68						
+USGS	03183500	1934-03-05		32300		13.23						
+USGS	03183500	1935-01-23		45400		16.87						
+USGS	03183500	1936-03-18		53100		18.62						
+USGS	03183500	1937-01-21		34300		14.16						
+USGS	03183500	1937-10-28		32800		13.32						
+USGS	03183500	1939-02-04		38600		15.34						
+USGS	03183500	1940-04-20		29900		12.57						
+USGS	03183500	1941-04-06		11500		7.57						
+USGS	03183500	1942-05-17		35300		13.88						
+USGS	03183500	1943-03-13		34000		14.08						
+USGS	03183500	1944-02-23		25200		11.35						
+USGS	03183500	1945-01-02		19000		9.70						
+USGS	03183500	1946-01-08		39900		15.68						
+USGS	03183500	1947-03-14		24400		11.15						
+USGS	03183500	1948-04-14		40300		15.69						
+USGS	03183500	1948-12-16		37100		14.94						
+USGS	03183500	1950-01-31		31500		13.35						
+USGS	03183500	1951-06-14		29300		12.75						
+USGS	03183500	1952-03-12		27600		12.58						
+USGS	03183500	1953-02-22		47100		17.43						
+USGS	03183500	1954-03-01		29700		13.20						
+USGS	03183500	1955-03-06		44400		16.76						
+USGS	03183500	1956-03-15		18200		9.50						
+USGS	03183500	1957-01-30		28900		12.58						
+USGS	03183500	1958-05-06		26700		12.01						
+USGS	03183500	1959-06-03		23900		11.19						
+USGS	03183500	1960-03-31		35500		14.42						
+USGS	03183500	1961-02-26		31400		13.28						
+USGS	03183500	1962-03-22		35500		14.43						
+USGS	03183500	1963-03-12		49800		17.95						
+USGS	03183500	1964-03-06		39600		15.64						
+USGS	03183500	1965-02-08		28400		12.47						
+USGS	03183500	1966-02-14		26400		11.89						
+USGS	03183500	1967-03-07		60600		19.94						
+USGS	03183500	1968-03-13		27500		12.24						
+USGS	03183500	1969-08-20		44600		17.11						
+USGS	03183500	1969-12-31		45100		17.26						
+USGS	03183500	1971-02-14		28000		12.37						
+USGS	03183500	1972-02-26		47200		17.86						
+USGS	03183500	1973-02-03		26200		11.85						
+USGS	03183500	1973-12-27		63500		20.41						
+USGS	03183500	1975-03-14		25600		11.70						
+USGS	03183500	1976-01-01		31700		13.43						
+USGS	03183500	1977-04-05		59900		19.82						
+USGS	03183500	1978-03-27		47000		17.81						
+USGS	03183500	1979-02-25		32900		13.76						
+USGS	03183500	1980-03-18		28200		12.44						
+USGS	03183500	1981-05-29		29500		12.80						
+USGS	03183500	1982-03-21		35000		14.37						
+USGS	03183500	1982-11-29		21400		10.50						
+USGS	03183500	1984-02-15		38700		15.42						
+USGS	03183500	1985-05-24		20700		10.29						
+USGS	03183500	1985-11-05		90600		23.95						
+USGS	03183500	1987-04-16		33800		14.02						
+USGS	03183500	1988-01-20		25900		11.78						
+USGS	03183500	1989-04-26		38500		15.37						
+USGS	03183500	1990-01-01		32200		13.58						
+USGS	03183500	1991-03-24		35200		14.43						
+USGS	03183500	1992-04-22		26900		12.06						
+USGS	03183500	1993-03-24		36200		14.71						
+USGS	03183500	1994-02-10		44500		16.69						
+USGS	03183500	1995-01-16		39900		15.68						
+USGS	03183500	1996-01-20		94000		24.33						
+USGS	03183500	1996-12-02		41400		16.05						
+USGS	03183500	1998-01-09		32400		13.63						
+USGS	03183500	1999-01-25		18800		9.74						
+USGS	03183500	2000-02-19		32600		13.68						
+USGS	03183500	2001-07-30		30000		12.95						
+USGS	03183500	2002-04-29		31600		13.41						
+USGS	03183500	2003-02-23		46100		17.03						
+USGS	03183500	2003-11-20		45400		16.88						
+USGS	03183500	2005-03-29		23700		11.14						
+USGS	03183500	2006-06-28		24200		11.29						
+USGS	03183500	2007-03-02		45200		16.84						
+USGS	03183500	2008-03-05		35800		14.61						
+USGS	03183500	2009-05-05		20000		10.09						
+USGS	03183500	2010-01-26		53900		18.72						
+USGS	03183500	2011-04-29		29700		12.87						
+USGS	03183500	2012-03-01		29800		12.90						
+USGS	03183500	2013-01-31		40100		15.74						
+USGS	03183500	2014-05-16		30300		13.04						
+USGS	03183500	2015-03-12		36400		13.83						
+USGS	03183500	2016-06-24		80700		22.00						
+USGS	03183500	2017-05-25	15:00	34900		13.49						
+USGS	03183500	2018-04-16	23:30	44400		15.49						
+USGS	03183500	2019-02-25	02:30	24700		11.13						
+USGS	03183500	2020-04-13	22:45	27400		11.87						
+USGS	03183500	2021-03-01	20:15	52600		17.53						
+USGS	03183500	2022-02-05	00:15	30800		12.70						
+USGS	03183500	2023-02-17	20:15	39300		14.69						
+USGS	03183500	2024-01-28	23:30	26100		11.53						
+USGS	03183500	2025-02-07	08:15	42100		15.31						
