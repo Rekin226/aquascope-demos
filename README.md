@@ -24,6 +24,7 @@ Self-contained, reproducible Jupyter notebooks on real data — every headline r
 | 04 | [Mann-Kendall trend & Pettitt change-point — Red River at Grand Forks](04_red_river_trend/) | USGS gauge 05082500 · annual peaks 1882–2025         | Mann-Kendall · Sen's slope · Pettitt · PELT     | Ryberg et al. (2014) J. Hydrol. Eng.; Vecchia (2008) USGS SIR  |
 | 05 | [Bivariate flood copula — Potomac peak/volume](05_potomac_copula/)                     | USGS gauge 01646500 · daily 1950–2025                | Gaussian/Clayton/Gumbel/Frank · joint return periods | Salvadori & De Michele (2004) WRR; Genest & Favre (2007) JHE  |
 | 06 | [Taiwan RPI & DO trend — Tamsui River basin](06_tamsui_water_quality/)                 | Taiwan MOENV dataset AQX_P_07 · multi-station WQ     | AI recommender · Taiwan RPI · Mann-Kendall      | Taiwan EPA RPI methodology; Chen & Liu (2003) EMA; Liu et al. (2019) Water |
+| 07 | [Flood frequency: Greenbrier River at Alderson](07_greenbrier_flood_frequency/) | USGS gauge 03183500 · 1896–2025 · n = 130 | LP3 with regional skew · GEV (L-moments) · Q-Q | FEMA Greenbrier County FIS Table 9 (within ±4 %); USGS SIR 2010-5033 (within 0.1 %) |
 
 Every case fetches its own data at run time, runs the analysis end-to-end, generates the committed plots in `outputs/`, and prints a side-by-side comparison against the published reference.
 
