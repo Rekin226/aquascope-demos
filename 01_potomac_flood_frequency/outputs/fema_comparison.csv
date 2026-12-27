@@ -1,0 +1,5 @@
+return_period_yr,fis_2010_cfs,lp3_1931_2003_cfs,delta_pct,within_10pct,lp3_full_record_cfs,full_record_delta_pct
+10,240000,237939,-0.9,True,225803,-5.9
+50,395000,392727,-0.6,True,353974,-10.4
+100,475000,473112,-0.4,True,417601,-12.1
+500,698000,700244,0.3,True,589833,-15.5
